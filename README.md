@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=7dd3fc&height=200&section=header&text=Pruthviraj%20Patil&fontSize=42&fontColor=ffffff&animation=twinkling&fontAlignY=35&desc=Java%20Backend%20Developer&descAlignY=55&descSize=20" width="100%"/>
 
 <a href="https://github.com/Pruthviraj-Patil-1434">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=7DD3FC&center=true&vCenter=true&width=600&lines=Java+%7C+Spring+Boot+%7C+REST+APIs+%7C+Microservices;Building+CampusJot+with+IIT+Bombay;Building+Civic+Circuit+%E2%80%94+Gamified+Civics+Learning;Python+%7C+Django+REST+Framework+%7C+Docker+%7C+AWS;Open+to+Full-Time+Backend+%2F+Full+Stack+Roles" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=7DD3FC&center=true&vCenter=true&width=600&lines=Java+%7C+Spring+Boot+%7C+REST+APIs+%7C+Microservices;Developed+CampusJot+with+IIT+Bombay;Developed+Civic+Circuit+%E2%80%94+Gamified+Civics+Learning;Python+%7C+Django+REST+Framework+%7C+Docker+%7C+AWS;Open+to+Full-Time+Backend+%2F+Full+Stack+Roles" alt="Typing SVG" />
 </a>
 
 <br/>
